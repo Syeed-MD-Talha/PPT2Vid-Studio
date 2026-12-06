@@ -1,0 +1,16 @@
+node_modules/
+target/
+dist/
+resources/runtime/
+resources/models/
+resources/worker/
+vendor/
+artifacts/
+*.log
+.env*
+!.env.example
+/PPT2Vid Studio Setup.exe
+/PPT2Vid Studio Setup.sha256
+
+/PPT2Vid Studio.exe
+Demo/production/

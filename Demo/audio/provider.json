@@ -1,0 +1,15 @@
+{
+  "audio_seconds": 7.358333333333333,
+  "chunks": 2,
+  "device": "cpu",
+  "generate_save_seconds": 4.5063383,
+  "load_setup_seconds": 4.1152373,
+  "model": "KittenML/kitten-tts-mini-0.8",
+  "output": "C:\\==Projects==\\PPT2Vid Studio\\Demo\\audio\\provider.wav",
+  "real_time_factor": 0.6124129060022651,
+  "sample_rate": 24000,
+  "speed": 1.0,
+  "text_characters": 104,
+  "threads": 4,
+  "voice": "Jasper"
+}

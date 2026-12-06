@@ -1,0 +1,31 @@
+1
+00:00:00,600 --> 00:00:10,800
+Meet Presentation to Video Studio. Turn your presentation into a narrated video, with AI assisted scripts and speech generated on your computer.
+
+2
+00:00:12,133 --> 00:00:19,500
+Start with Settings. Choose a vision capable model, connect your provider, and save your API key once.
+
+3
+00:00:20,867 --> 00:00:29,633
+Choose your voice, speaking speed, captions, and resolution. Save these choices for this project and future presentations.
+
+4
+00:00:31,000 --> 00:00:40,433
+Import a PowerPoint or PDF. Slides stay in their original order, while extracted text and visual content provide context for the narration.
+
+5
+00:00:41,800 --> 00:00:52,433
+Click Generate Video. For a new deck, AI writes the script. Local Kitten speech creates the voiceover, and the app exports your MP4.
+
+6
+00:00:53,800 --> 00:01:01,533
+Review each slide, refine the words, and preview the measured timeline. Saved scripts and audio make retries easier.
+
+7
+00:01:02,867 --> 00:01:10,900
+Open the Video Folder to find your finished video and subtitles. You get a full HD file, ready to present or share.
+
+8
+00:01:12,233 --> 00:01:18,233
+From slides to story. One workspace. Your presentation, brought to life.

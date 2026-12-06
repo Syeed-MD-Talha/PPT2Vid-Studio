@@ -1,0 +1,57 @@
+{
+  "connectors": 5,
+  "frames": 450,
+  "nodes": 6,
+  "output": "C:\\==Projects==\\PPT2Vid Studio\\artifacts/reveal-smoke\\six-node-reveal.mp4",
+  "passed": true,
+  "source_unchanged": true,
+  "stages": [
+    {
+      "element_ids": [
+        "s001_e4"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-00.png",
+      "segment_id": "s001_n001"
+    },
+    {
+      "element_ids": [
+        "s001_e6",
+        "s001_e5"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-01.png",
+      "segment_id": "s001_n002"
+    },
+    {
+      "element_ids": [
+        "s001_e8",
+        "s001_e7"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-02.png",
+      "segment_id": "s001_n003"
+    },
+    {
+      "element_ids": [
+        "s001_e10",
+        "s001_e9"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-03.png",
+      "segment_id": "s001_n004"
+    },
+    {
+      "element_ids": [
+        "s001_e12",
+        "s001_e11"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-04.png",
+      "segment_id": "s001_n005"
+    },
+    {
+      "element_ids": [
+        "s001_e14",
+        "s001_e13"
+      ],
+      "image": "reveals/cd14b1bc43979deaa184c40005b56e41b9617ff86efe4875066493439f18055a/stage-05.png",
+      "segment_id": "s001_n006"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ppt2vid-studio",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "worker:bundle": "node scripts/build-worker.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "prepare:runtime": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-runtime.ps1",
+    "desktop:build": "npm run build && npm run worker:bundle && npm run prepare:runtime && tauri build",
+    "spike": "cargo run --release -p studio-core --bin feasibility --"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.541",
+    "@tauri-apps/api": "2.12.4",
+    "@tauri-apps/plugin-dialog": "2.8.4",
+    "lucide-react": "0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.541",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "@tauri-apps/cli": "2.12.4",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.27.4",
+    "pdf-lib": "1.17.1",
+    "pptxgenjs": "4.0.1",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.6"
+  }
+}

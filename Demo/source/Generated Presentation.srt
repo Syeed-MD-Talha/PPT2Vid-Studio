@@ -1,0 +1,88 @@
+1
+00:00:00,000 --> 00:00:04,042
+Welcome to PPT2VID Local Studio.
+
+2
+00:00:04,042 --> 00:00:08,083
+Here, we focus on a clearer path from slides to stories.
+
+3
+00:00:08,083 --> 00:00:10,425
+Your ideas, in motion.
+
+4
+00:00:10,425 --> 00:00:17,267
+This slide introduces PPT2VID Local Studio, with the theme "Local by design."
+
+5
+00:00:17,267 --> 00:00:23,308
+It presents three main elements: original slides, offline speech, and your API key.
+
+6
+00:00:23,308 --> 00:00:28,025
+Together, these points frame the slide's local-by-design message.
+
+7
+00:00:28,025 --> 00:00:30,592
+This is slide two in the sequence.
+
+8
+00:00:30,592 --> 00:00:37,508
+PPT2VID Local Studio is built around one pipeline with five deliberate steps.
+
+9
+00:00:37,508 --> 00:00:40,375
+First, import your presentation.
+
+10
+00:00:40,375 --> 00:00:42,742
+Next, narrate your content.
+
+11
+00:00:42,742 --> 00:00:44,508
+Then move through the Voice step.
+
+12
+00:00:44,508 --> 00:00:47,100
+After that, preview the result.
+
+13
+00:00:47,100 --> 00:00:49,967
+Finally, export the finished video.
+
+14
+00:00:49,967 --> 00:00:56,208
+This slide is titled measured results, honest claims, and it centres on a single bar chart.
+
+15
+00:00:56,208 --> 00:01:03,550
+The chart compares three categories, labelled A, B and C, against a vertical axis running from zero to seventy.
+
+16
+00:01:03,550 --> 00:01:08,742
+Category A reaches 20, B reaches 40, and C reaches 60 on that axis.
+
+17
+00:01:08,742 --> 00:01:16,083
+The slide does not say what the three categories represent, what the axis is measuring, or what units apply.
+
+18
+00:01:16,083 --> 00:01:23,875
+So the headline stays qualitative for now: the numbers are shown, but the claim they support still needs its context spelled out.
+
+19
+00:01:23,875 --> 00:01:27,917
+Welcome to PPT2VID Local Studio.
+
+20
+00:01:27,917 --> 00:01:30,683
+Get ready for your next presentation.
+
+21
+00:01:30,683 --> 00:01:33,725
+Write, listen, preview, and export.
+
+22
+00:01:33,725 --> 00:01:38,717
+The Unicode check shows café, naïve, and Greek text displaying correctly.
+

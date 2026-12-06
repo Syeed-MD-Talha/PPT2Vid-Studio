@@ -1,0 +1,20 @@
+{
+  "audio_seconds": 46.00833333333333,
+  "checks": [
+    "PPTX text/notes + faithful raster",
+    "manual scripts",
+    "warm Mini inference",
+    "selective regeneration preserves other WAVs",
+    "sample-derived timeline and SRT",
+    "validated H.264/AAC export",
+    "SQLite reopen retains edits"
+  ],
+  "duration_frames": 1381,
+  "elapsed_seconds": 320.6217097,
+  "final_segments": 11,
+  "initial_segments": 10,
+  "output": "C:\\==Projects==\\PPT2Vid Studio\\artifacts/offline-smoke\\five-slides.mp4",
+  "passed": true,
+  "project_id": "de41575b-9d75-4fef-b719-b24d2e6f692a",
+  "unchanged_audio_hash": "e57c14c8561d8cad425047849a0170722e0538821c584b42c3515688dfdc0469"
+}

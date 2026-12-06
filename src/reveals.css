@@ -1,0 +1,61 @@
+.reveal-editor {
+  border-top: 1px solid #43523d;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 10px;
+  color: #afc2a1;
+}
+.reveal-editor > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 10px;
+}
+.reveal-editor > summary > span {
+  font-size: 6px;
+  border: 1px solid #5c704c;
+  padding: 3px;
+  border-radius: 3px;
+  margin-left: auto;
+  letter-spacing: 0.5px;
+}
+.reveal-editor > p {
+  font-size: 9px;
+  line-height: 1.7;
+  color: #8fa280;
+}
+.reveal-step {
+  margin: 12px 0;
+  background: #202d22;
+  border: 1px solid #43563a;
+  border-radius: 5px;
+  padding: 9px;
+}
+.reveal-step > summary {
+  font-size: 9px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.reveal-step small {
+  display: block;
+  color: #7f966e;
+  font-size: 8px;
+  margin-top: 4px;
+}
+.reveal-step label {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #a6bd95;
+  font-size: 9px;
+  line-height: 1.5;
+  margin: 11px 0;
+}
+.reveal-step input {
+  margin-top: 0;
+  flex-shrink: 0;
+}
+.reveal-step label span {
+  overflow-wrap: anywhere;
+}

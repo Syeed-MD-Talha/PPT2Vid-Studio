@@ -1,0 +1,23 @@
+PPT2VID STUDIO
+Meet Presentation to Video Studio. Turn your presentation into a narrated video, with AI assisted scripts and speech generated on your computer.
+
+01 / CONNECT YOUR AI
+Start with Settings. Choose a vision capable model, connect your provider, and save your API key once.
+
+02 / CHOOSE YOUR DELIVERY
+Choose your voice, speaking speed, captions, and resolution. Save these choices for this project and future presentations.
+
+03 / BRING YOUR PRESENTATION
+Import a PowerPoint or PDF. Slides stay in their original order, while extracted text and visual content provide context for the narration.
+
+04 / GENERATE
+Click Generate Video. For a new deck, AI writes the script. Local Kitten speech creates the voiceover, and the app exports your MP4.
+
+05 / REVIEW & REFINE
+Review each slide, refine the words, and preview the measured timeline. Saved scripts and audio make retries easier.
+
+06 / EXPORT & SHARE
+Open the Video Folder to find your finished video and subtitles. You get a full HD file, ready to present or share.
+
+YOUR PRESENTATION, BROUGHT TO LIFE
+From slides to story. One workspace. Your presentation, brought to life.

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "PPT2Vid Studio",
+  "version": "0.3.1",
+  "identifier": "studio.ppt2vid.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "PPT2Vid Studio",
+        "theme": "Dark",
+        "backgroundColor": "#171b1d",
+        "width": 1440,
+        "height": 940,
+        "minWidth": 1100,
+        "minHeight": 720
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost data: blob:; media-src 'self' asset: http://asset.localhost blob:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; script-src 'self'",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$APPLOCALDATA/projects/**",
+          "$APPLOCALDATA/previews/**"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico",
+      "icons/32x32.png",
+      "icons/128x128.png"
+    ],
+    "resources": {
+      "../resources/": "resources/"
+    },
+    "windows": {
+      "nsis": {
+        "displayLanguageSelector": false,
+        "compression": "zlib"
+      }
+    }
+  }
+}
