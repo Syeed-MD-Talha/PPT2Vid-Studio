@@ -4,6 +4,15 @@
 
 PPT2Vid Studio reads your slides, writes a narration script with a vision-capable AI model you choose, speaks it with the local KittenTTS Mini 0.8 engine, and exports a 1080p/720p H.264/AAC video with optional SRT captions.
 
+## Download
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20installer%20v0.3.1-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/releases/download/v0.3.1/PPT2Vid.Studio.Setup.exe)
+
+- **[PPT2Vid.Studio.Setup.exe](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/releases/download/v0.3.1/PPT2Vid.Studio.Setup.exe)**: Windows 10/11 (64-bit), 372 MB. All releases are on the [Releases page](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/releases).
+- You need your own AI provider API key. Enter it in **Settings** (the gear icon, bottom-left). It is stored in Windows Credential Manager on your PC.
+- The installer is not code-signed yet, so Windows SmartScreen may warn you. Click **More info**, then **Run anyway**.
+- To check the download, run `Get-FileHash .\PPT2Vid.Studio.Setup.exe` in PowerShell. The SHA-256 should be `33178B444902EC0DA93CAF51E4BA43F450DFF1FABD782130BADC9DAD79F5F593`.
+
 ## Highlights
 
 - Import PPTX or PDF. Text and speaker notes are used first; slide images are sent only when needed.
