@@ -4,6 +4,12 @@
 
 PPT2Vid Studio reads your slides, writes a narration script with a vision-capable AI model you choose, speaks it with the local KittenTTS Mini 0.8 engine, and exports a 1080p/720p H.264/AAC video with optional SRT captions.
 
+## Demo video
+
+[![Watch the 1-minute PPT2Vid Studio demo](docs/media/demo-poster.png)](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/blob/main/docs/media/ppt2vid-studio-demo.mp4)
+
+*Click the image to watch the demo (56 seconds, with sound). The voiceover was made with the app's own offline voice.*
+
 ## Download
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20installer%20v0.3.1-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/releases/download/v0.3.1/PPT2Vid.Studio.Setup.exe)
