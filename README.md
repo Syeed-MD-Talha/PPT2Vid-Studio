@@ -14,6 +14,16 @@ PPT2Vid Studio reads your slides, writes a narration script with a vision-capabl
 
 *Status: development beta (v0.3.1), not a finished release.*
 
+## Screenshots
+
+**Home: start a project or open your workspace**
+
+![PPT2Vid Studio home screen](docs/screenshots/home.png)
+
+**Editor: slides, narration script and voice timeline**
+
+![PPT2Vid Studio project editor](docs/screenshots/editor.png)
+
 ## Overview
 
 Version 0.3.1 adds a dark Windows title bar and scrollbars, with one bottom-left Settings gear for provider setup, voice/video preferences and local resources.
