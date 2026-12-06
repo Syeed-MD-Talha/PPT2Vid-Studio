@@ -6,9 +6,9 @@ PPT2Vid Studio reads your slides, writes a narration script with a vision-capabl
 
 ## Demo video
 
-[![Watch the 1-minute PPT2Vid Studio demo](docs/media/demo-poster.png)](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/blob/main/docs/media/ppt2vid-studio-demo.mp4)
+[![Watch the 1-minute PPT2Vid Studio demo](docs/media/demo-poster.png)](https://github.com/Syeed-MD-Talha/PPT2Vid-Studio/raw/main/docs/media/ppt2vid-studio-demo.mp4)
 
-*Click the image to watch the demo (56 seconds, with sound). The voiceover was made with the app's own offline voice.*
+*Click the image to open the demo video (56 seconds, 1080p, with sound). The voiceover was made with the app's own offline voice.*
 
 ## Download
 
