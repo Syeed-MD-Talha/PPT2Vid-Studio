@@ -165,7 +165,7 @@ pub fn cancel_download() {
     CANCEL_DOWNLOAD.store(true, Ordering::Relaxed);
 }
 
-fn download_client() -> Result<reqwest::blocking::Client> {
+pub(crate) fn download_client() -> Result<reqwest::blocking::Client> {
     Ok(reqwest::blocking::Client::builder()
         .connect_timeout(Duration::from_secs(30))
         .timeout(None)

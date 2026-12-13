@@ -75,7 +75,7 @@ Everything after the script, which means the voice, the timing and the video ren
 
 > The installer is not code-signed yet, so Windows SmartScreen may warn you. Click **More info → Run anyway**.
 > To verify the download, run `Get-FileHash .\PPT2Vid-Studio-Setup.exe` in PowerShell. The SHA-256 should be:
-> `1BBEE22A76C1E036E0F0E56D89FF18E42F7C039FB77FC600B9E0FCC372D0B438`
+> `83DDEF31F6D69FF56ABD3F235B3D8CD059C0734760D06678D9F7E1343F881939`
 
 ### 2. Choose how scripts are written
 
@@ -90,21 +90,21 @@ Open **Settings** (the gear at the bottom left):
 2. Click **Generate video**.
 3. Click **Video folder** to open your finished MP4.
 
-> **About `.pptx` files:** slides are rendered with [LibreOffice](https://www.libreoffice.org/) (free, optional). Install it once, or, if you don't want to, export your deck from PowerPoint with **File → Save As → PDF** and import the PDF. PDFs work out of the box.
+> **About `.pptx` files:** PowerPoint slides are rendered with [LibreOffice](https://www.libreoffice.org/). You don't have to install it yourself: the first time you import a `.pptx`, click **Download PowerPoint converter** on the import screen (a one-time, checksum-verified download of about 373 MB, kept inside the app, no admin rights needed). If you already have LibreOffice installed, the app uses it. PDFs need no converter at all, so you can also export from PowerPoint with **File → Save As → PDF** and import the PDF.
 
 ### Requirements
 
 - Windows 10 or 11, 64-bit
-- About 4 GB of free disk space (more for your projects and videos)
+- About 4 GB of free disk space, plus about 1.5 GB if you download the PowerPoint converter (and more for your projects and videos)
 - 8 GB of RAM recommended. The built-in model uses roughly 3 to 4 GB while it is running.
-- An internet connection only for the one-time model download or if you use a cloud provider
+- An internet connection only for the one-time downloads (AI model, PowerPoint converter) or if you use a cloud provider
 
 ## 🔒 Privacy
 
 - Projects, voice and rendering stay on your PC, under `%LOCALAPPDATA%\studio.ppt2vid.desktop`. Your original presentation is copied, never modified.
 - API keys are stored in **Windows Credential Manager**, not in a file.
 - In cloud mode, slide content is sent to your provider **only after you allow it in Settings**.
-- There is no telemetry or analytics code. The only network connections are to the AI provider you choose and to Hugging Face for the one-time model download.
+- There is no telemetry or analytics code. The only network connections are to the AI provider you choose, to Hugging Face for the one-time model download, and to The Document Foundation for the optional one-time PowerPoint converter download.
 
 ## 🎬 Features
 

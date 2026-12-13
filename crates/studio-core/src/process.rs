@@ -139,6 +139,10 @@ impl Runtime {
         {
             return Some(path.clone());
         }
+        // A converter the app downloaded itself comes first; it is known to work.
+        if let Some(path) = crate::converter_download::installed() {
+            return Some(path);
+        }
         let candidates = [
             self.resources
                 .parent()

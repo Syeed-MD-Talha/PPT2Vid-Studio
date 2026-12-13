@@ -16,7 +16,7 @@ This is a development build. Attribution inventory does not constitute a complet
 | Node | 24.20.0, copied private runtime | Node license/third-party notices required. https://github.com/nodejs/node/blob/v24.20.0/LICENSE |
 | Chrome Headless Shell | 158.0.8127.2 pinned by Remotion | Chromium and third-party notices; copied with runtime files. Source: https://chromium.googlesource.com/chromium/src/ |
 | Poppler | Existing bundled Windows PDF tools and DLLs | GPL; source/distribution review required. https://poppler.freedesktop.org/ |
-| LibreOffice | 26.2.7.3 project-local optional converter | Not bundled. Users may use an installed copy; local feasibility extraction is under ignored vendor/. https://www.libreoffice.org/about-us/licenses/ |
+| LibreOffice | 26.2.7.3, official signed MSI from The Document Foundation, pinned by SHA-256 in crates/studio-core/src/converter_download.rs | Not bundled in the installer. Downloaded on demand by the app (one click, no admin rights) and unpacked into the app's own data folder, or an existing installation is used. LibreOffice is licensed under the MPL 2.0 and other open-source licences: https://www.libreoffice.org/about-us/licenses/ . It is only run as a separate converter process. |
 | pdf-extract / lopdf | 0.12.1 / lockfile version | Native Rust PDF text extraction; Cargo package licenses apply. |
 | Tauri / React / Rust crates | Exact versions in package-lock.json and Cargo.lock | Preserve their package license/notice files. Full cargo-license inventory is a release gate. |
 

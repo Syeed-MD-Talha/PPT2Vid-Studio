@@ -10,6 +10,7 @@ import type {
   AiSettingsView,
   AiModel,
   LocalModelStatus,
+  ConverterStatus,
 } from "./types";
 export const desktop = isTauri();
 export const api = {
@@ -25,6 +26,9 @@ export const api = {
   testVision: () => invoke<AiSettingsView>("ai_settings_test"),
   visionModels: (config: AiConfig, secret = "") =>
     invoke<AiModel[]>("ai_vision_models", { config, secret }),
+  converterStatus: () => invoke<ConverterStatus>("converter_status"),
+  converterDownload: () => invoke("converter_download"),
+  converterCancel: () => invoke("converter_download_cancel"),
   localStatus: () => invoke<LocalModelStatus>("local_model_status"),
   localDownload: () => invoke("local_model_download"),
   localCancel: () => invoke("local_model_cancel"),

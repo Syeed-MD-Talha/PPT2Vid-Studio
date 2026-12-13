@@ -79,6 +79,18 @@ async fn ai_vision_models(
     .map_err(|e| e.to_string())?
 }
 #[tauri::command]
+fn converter_status(state: State<'_, AppState>) -> studio_core::converter_download::Status {
+    studio_core::converter_download::status(state.runtime.converter().is_some())
+}
+#[tauri::command]
+fn converter_download() -> Reply<()> {
+    studio_core::converter_download::start().map_err(|e| format!("{e:#}"))
+}
+#[tauri::command]
+fn converter_download_cancel() {
+    studio_core::converter_download::cancel();
+}
+#[tauri::command]
 fn local_model_status() -> studio_core::local_engine::Status {
     studio_core::local_engine::status()
 }
@@ -273,5 +285,5 @@ fn main() {
             std::thread::spawn(move||{let work=root.join("feasibility");let _=std::fs::create_dir_all(&work);let result=studio_core::feasibility::demo(&runtime,&work.join("project"),&work.join("ten-seconds.mp4"),&std::sync::atomic::AtomicBool::new(false));let report=match &result{Ok(())=>serde_json::json!({"passed":true,"output":work.join("ten-seconds.mp4"),"resources":runtime.resources}),Err(e)=>serde_json::json!({"passed":false,"error":e.to_string()})};let _=std::fs::write(work.join("packaged-smoke.json"),serde_json::to_vec_pretty(&report).unwrap());handle.exit(if result.is_ok(){0}else{1});});
         }
         app.manage(service);Ok(())
-    }).invoke_handler(tauri::generate_handler![studio_preferences_get,studio_preferences_save,project_trash,project_restore,project_trashed,ai_settings_get,ai_settings_save,ai_settings_test,ai_vision_models,local_model_status,local_model_download,local_model_cancel,open_video_folder,project_list,project_create,project_open,project_directory,narration_update,project_settings,job_start,job_get,job_cancel,timeline_compile,ai_key_set,ai_key_status,ai_key_delete,ai_test,ai_models,diagnostics,converter_set,visual_reset,open_project_folder,spike_export]).build(tauri::generate_context!()).expect("Unable to start PPT2Vid Studio").run(|_app,event|{if let tauri::RunEvent::Exit=event{studio_core::local_engine::shutdown();}});
+    }).invoke_handler(tauri::generate_handler![studio_preferences_get,studio_preferences_save,project_trash,project_restore,project_trashed,ai_settings_get,ai_settings_save,ai_settings_test,ai_vision_models,converter_status,converter_download,converter_download_cancel,local_model_status,local_model_download,local_model_cancel,open_video_folder,project_list,project_create,project_open,project_directory,narration_update,project_settings,job_start,job_get,job_cancel,timeline_compile,ai_key_set,ai_key_status,ai_key_delete,ai_test,ai_models,diagnostics,converter_set,visual_reset,open_project_folder,spike_export]).build(tauri::generate_context!()).expect("Unable to start PPT2Vid Studio").run(|_app,event|{if let tauri::RunEvent::Exit=event{studio_core::local_engine::shutdown();}});
 }

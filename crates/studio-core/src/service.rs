@@ -393,6 +393,7 @@ impl Service {
         let store = Store::open(root)?;
         store.recover()?;
         crate::local_engine::init(&resources, &store.root);
+        crate::converter_download::init(&store.root);
         let runtime = Runtime::new(resources);
         if let Ok(bytes) = fs::read(store.root.join("converter.json")) {
             if let Ok(path) = serde_json::from_slice::<PathBuf>(&bytes) {

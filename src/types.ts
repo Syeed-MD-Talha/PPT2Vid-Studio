@@ -15,6 +15,16 @@ export type AiSettingsView = {
   readiness_message: string;
 };
 export type AiModel = { id: string; vision: boolean | null };
+export type ConverterStatus = {
+  available: boolean;
+  downloaded_copy: boolean;
+  downloading: boolean;
+  phase: string;
+  downloaded: number;
+  total: number;
+  error: string;
+  version: string;
+};
 export type LocalModelStatus = {
   engine_ready: boolean;
   model_ready: boolean;

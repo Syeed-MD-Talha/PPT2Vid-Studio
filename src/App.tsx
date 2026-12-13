@@ -36,6 +36,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import { api, asset, desktop } from "./api";
+import ConverterPanel from "./ConverterPanel";
 import RevealEditor from "./RevealEditor";
 import StudioSettings from "./StudioSettings";
 import VoiceSettings from "./VoiceSettings";
@@ -652,10 +653,10 @@ export default function App() {
                   Choose presentation
                   <ArrowUpRight size={17} />
                 </button>
-                <small>
-                  PowerPoint rendering uses an optional LibreOffice
-                  installation. PDF works locally.
-                </small>
+                <ConverterPanel
+                  locked={locked}
+                  onChange={() => void api.diagnostics().then(setDiag)}
+                />
               </div>
             ) : (
               <div className="editor-grid">
@@ -1393,10 +1394,13 @@ export default function App() {
                   ))}
                 </div>
                 <p>
-                  PowerPoint files need a detected LibreOffice converter for
-                  faithful slide images. PDF rendering uses the bundled local
-                  adapter.
+                  PowerPoint files need a LibreOffice converter for faithful
+                  slide images. PDF rendering uses the bundled local adapter.
                 </p>
+                <ConverterPanel
+                  locked={locked}
+                  onChange={() => void api.diagnostics().then(setDiag)}
+                />
                 <button
                   className="secondary full"
                   disabled={locked}

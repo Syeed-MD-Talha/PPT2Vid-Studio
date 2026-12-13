@@ -374,7 +374,7 @@ pub fn rasterize(
     let pdf = if is_pdf {
         source.to_path_buf()
     } else {
-        let converter = runtime.converter().context("PPTX_RENDERER_MISSING: Install LibreOffice, or export the presentation as PDF and import that file. Text extraction alone cannot preserve slide appearance.")?;
+        let converter = runtime.converter().context("PPTX_RENDERER_MISSING: PowerPoint files need a one-time converter. Use the \"Download PowerPoint converter\" button on this screen (or in Settings), or export the presentation as PDF and import that file. Text extraction alone cannot preserve slide appearance.")?;
         // LibreOffice's internal profile paths can exceed MAX_PATH when nested
         // under project/import UUIDs. Keep its disposable profile shallow.
         let profile =
