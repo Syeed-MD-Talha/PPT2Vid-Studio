@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules/
+target/
+dist/
+
+# Downloaded or staged by the setup scripts (never committed)
+resources/runtime/
+resources/models/
+resources/worker/
+vendor/
+artifacts/
+
+# Installers and release files (publish these as GitHub Release assets instead)
+/PPT2Vid Studio Setup.exe
+/PPT2Vid Studio Setup.sha256
+/PPT2Vid Studio.exe
+/PPT2Vid-Studio-Setup.exe
+*.msi
+
+# Demo and production media
+/Demo/
+
+# Logs, secrets and editor/OS files
+*.log
+.env*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
